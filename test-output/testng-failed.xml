@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TadkaFlow Restaurant SaaS QA &amp; Defect Verification Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Functional Regression Tests(failed)">
+    <classes>
+      <class name="com.tadkaflow.qa.tests.TadkaFlowFunctionalTest">
+        <methods>
+          <include name="setupBrowser"/>
+          <include name="tearDownBrowser"/>
+          <include name="verifyMenuVegToggleAndSearchFilter"/>
+        </methods>
+      </class> <!-- com.tadkaflow.qa.tests.TadkaFlowFunctionalTest -->
+    </classes>
+  </test> <!-- Functional Regression Tests(failed) -->
+  <test thread-count="5" name="Live Defect Verification Tests(failed)">
+    <classes>
+      <class name="com.tadkaflow.qa.tests.TadkaFlowDefectVerificationTest">
+        <methods>
+          <include name="verifyOrderPlacedModalShowsGstConsistentTotal"/>
+          <include name="verifyUpiIdValidationOnSettings"/>
+          <include name="verifyScanAndCartHideDisabledDeliveryControls"/>
+          <include name="verifyDashboardHasNoDuplicateAlertButton"/>
+          <include name="verifyLiveOrderCardHasNoNestedButtons"/>
+          <include name="setupBrowser"/>
+          <include name="verifySuperAdminActiveAdminsShowsManagementList"/>
+          <include name="verifyKitchenPreparingCountExcludesAcceptedOrders"/>
+          <include name="tearDownBrowser"/>
+          <include name="verifyMobileKitchenAndSuperAdminVenuesHaveNoClippingOrOverflow"/>
+          <include name="verifySettingsBrandingMentionsTadkaFlow"/>
+        </methods>
+      </class> <!-- com.tadkaflow.qa.tests.TadkaFlowDefectVerificationTest -->
+    </classes>
+  </test> <!-- Live Defect Verification Tests(failed) -->
+</suite> <!-- Failed suite [TadkaFlow Restaurant SaaS QA & Defect Verification Suite] -->

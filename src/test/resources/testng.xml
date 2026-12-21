@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TadkaFlow Restaurant SaaS QA &amp; Defect Verification Suite">
+    <test name="Functional Regression Tests">
+        <classes>
+            <class name="com.tadkaflow.qa.tests.TadkaFlowFunctionalTest"/>
+        </classes>
+    </test>
+    <test name="Live Defect Verification Tests">
+        <classes>
+            <class name="com.tadkaflow.qa.tests.TadkaFlowDefectVerificationTest"/>
+        </classes>
+    </test>
+</suite>
